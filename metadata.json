@@ -1,0 +1,7 @@
+{
+  "name": "Armin AI - Smart Education Platform",
+  "description": "An advanced, all-in-one educational AI designed for Iranian students, focusing on Konkur, programming, and cultural knowledge. Created by Armin Dehghan.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
